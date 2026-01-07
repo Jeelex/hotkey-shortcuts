@@ -34,6 +34,18 @@ else
 }
 return
 
+; Alt + A - Warp Terminal
+!a::
+IfWinExist, ahk_exe warp.exe ; Warp terminal executable
+{
+    WinActivate
+}
+else
+{
+    Run, C:\Users\g.hatzichristos\AppData\Local\Programs\Warp\warp.exe ; Launch Warp Terminal
+}
+return
+
 ; Alt + A - Microsoft's Terminal
 !a::
 IfWinExist, ahk_exe WindowsTerminal.exe ; Microsoft's Terminal executable
@@ -56,4 +68,5 @@ else
 {
     Run, C:\Program Files\Slack Deployment\slack.exe ;
 }
+
 return
