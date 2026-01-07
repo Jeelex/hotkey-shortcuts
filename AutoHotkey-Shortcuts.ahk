@@ -68,5 +68,4 @@ else
 {
     Run, C:\Program Files\Slack Deployment\slack.exe ;
 }
-
 return
